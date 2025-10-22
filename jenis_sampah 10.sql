@@ -1,0 +1,10 @@
+insert into jenis_sampah (nama_sampah, jenis_sampah, harga_per_kg) values ('Kaleng', 'Anorganik', '10000');
+insert into jenis_sampah (nama_sampah, jenis_sampah, harga_per_kg) values ('Botol', 'Anorganik', '5000');
+insert into jenis_sampah (nama_sampah, jenis_sampah, harga_per_kg) values ('Daun', 'Organik', '1000');
+insert into jenis_sampah (nama_sampah, jenis_sampah, harga_per_kg) values ('Kardus', 'Anorganik', '7000');
+insert into jenis_sampah (nama_sampah, jenis_sampah, harga_per_kg) values ('Plastik', 'Anorganik', '3000');
+insert into jenis_sampah (nama_sampah, jenis_sampah, harga_per_kg) values ('Kertas', 'Anorganik', '2000');
+insert into jenis_sampah (nama_sampah, jenis_sampah, harga_per_kg) values ('Plastik', 'Anorganik', '3000');
+insert into jenis_sampah (nama_sampah, jenis_sampah, harga_per_kg) values ('Kaleng', 'Anorganik', '10000');
+insert into jenis_sampah (nama_sampah, jenis_sampah, harga_per_kg) values ('Kardus', 'Anorganik', '7000');
+insert into jenis_sampah (nama_sampah, jenis_sampah, harga_per_kg) values ('Kertas', 'Anorganik', '2000');

@@ -1,0 +1,10 @@
+insert into detail_transaksi (berat_kg) values (16.97);
+insert into detail_transaksi (berat_kg) values (12.73);
+insert into detail_transaksi (berat_kg) values (47.82);
+insert into detail_transaksi (berat_kg) values (39.19);
+insert into detail_transaksi (berat_kg) values (44.58);
+insert into detail_transaksi (berat_kg) values (42.94);
+insert into detail_transaksi (berat_kg) values (12.39);
+insert into detail_transaksi (berat_kg) values (36.68);
+insert into detail_transaksi (berat_kg) values (49.48);
+insert into detail_transaksi (berat_kg) values (43.24);

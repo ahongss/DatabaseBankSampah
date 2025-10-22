@@ -1,0 +1,10 @@
+insert into users (nama_user, email, telepon, role) values ('Kimbra Ashworth', 'kashworth0@usgs.gov', '751-433-9525', 'Pelanggan');
+insert into users (nama_user, email, telepon, role) values ('Skye Jersch', 'sjersch1@e-recht24.de', '951-775-2547', 'Pelanggan');
+insert into users (nama_user, email, telepon, role) values ('Jenifer Hickford', 'jhickford2@tamu.edu', '350-763-3090', 'Pelanggan');
+insert into users (nama_user, email, telepon, role) values ('Addi Hurworth', 'ahurworth3@cdbaby.com', '223-764-5068', 'Pelanggan');
+insert into users (nama_user, email, telepon, role) values ('Cly Tuckley', 'ctuckley4@nature.com', '673-959-4936', 'Pelanggan');
+insert into users (nama_user, email, telepon, role) values ('Ewan Gilliam', 'egilliam5@edublogs.org', '612-494-2491', 'Pelanggan');
+insert into users (nama_user, email, telepon, role) values ('Marsh Wilcott', 'mwilcott6@fastcompany.com', '741-578-7526', 'Pelanggan');
+insert into users (nama_user, email, telepon, role) values ('Desdemona Conman', 'dconman7@howstuffworks.com', '560-121-3994', 'Petugas');
+insert into users (nama_user, email, telepon, role) values ('Giacopo Satch', 'gsatch8@themeforest.net', '732-517-5448', 'Pelanggan');
+insert into users (nama_user, email, telepon, role) values ('Pierrette Likly', 'plikly9@auda.org.au', '477-370-9315', 'Petugas');

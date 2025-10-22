@@ -1,0 +1,10 @@
+insert into tabungan (id_user, total_saldo) values (1, 175191.94);
+insert into tabungan (id_user, total_saldo) values (2, 114323.94);
+insert into tabungan (id_user, total_saldo) values (3, 647418.74);
+insert into tabungan (id_user, total_saldo) values (4, 420984.1);
+insert into tabungan (id_user, total_saldo) values (5, 50353.75);
+insert into tabungan (id_user, total_saldo) values (6, 726059.7);
+insert into tabungan (id_user, total_saldo) values (7, 466657.63);
+insert into tabungan (id_user, total_saldo) values (8, 371653.16);
+insert into tabungan (id_user, total_saldo) values (9, 858388.19);
+insert into tabungan (id_user, total_saldo) values (10, 298410.33);

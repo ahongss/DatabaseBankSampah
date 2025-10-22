@@ -1,0 +1,10 @@
+insert into transaksi (tgl_transaksi) values ('10/26/2024');
+insert into transaksi (tgl_transaksi) values ('08/30/2025');
+insert into transaksi (tgl_transaksi) values ('04/20/2025');
+insert into transaksi (tgl_transaksi) values ('03/25/2025');
+insert into transaksi (tgl_transaksi) values ('04/18/2025');
+insert into transaksi (tgl_transaksi) values ('03/10/2025');
+insert into transaksi (tgl_transaksi) values ('08/03/2025');
+insert into transaksi (tgl_transaksi) values ('10/04/2025');
+insert into transaksi (tgl_transaksi) values ('05/21/2025');
+insert into transaksi (tgl_transaksi) values ('09/19/2025');
